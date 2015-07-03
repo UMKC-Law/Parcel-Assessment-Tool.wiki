@@ -1,0 +1,12 @@
+- [census.gov](census.gov)
+ - median household income
+ - education level
+ - race 
+- [jacksongov.org/recorder](jacksongov.org/recorder)
+ - Outstanding liens can be found by searching "searching recorded docs online"
+- [maps.jacksongov.org/parcelviewer](maps.jacksongov.org/parcelviewer)
+ - Market value
+ - TIF information
+ - Exemption & abatements status
+- [online.encodeplus.com/regs/kansascity/doc-viewer.aspx](online.encodeplus.com/regs/kansascity/doc-viewer.aspx)
+ - Zoning Type Information and Regulations
