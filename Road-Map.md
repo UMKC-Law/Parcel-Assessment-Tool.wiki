@@ -1,6 +1,6 @@
 This is an outline of tasks that need to be completed for the Parcel Assessment Tool
 
-**Important Dates:** 
+**Important Upcoming Dates:** 
  
 _August 24_: Classes start: (New student onboarding)  
 _November_: 
