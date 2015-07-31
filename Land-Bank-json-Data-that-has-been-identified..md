@@ -1,3 +1,6 @@
+**This page will be deprecated soon**  
+_We will be changing our data sources._
+
 This is a reference for the data located in the [json file downloaded from cartodb](https://github.com/UMKC-Law/Parcel-Assessment-Tool/blob/gh-pages/data/LandBankParcels_06062015.geojson) and used extensively in [app_2.js](https://github.com/UMKC-Law/Parcel-Assessment-Tool/blob/gh-pages/js/app2.js)
 
 - address = address
