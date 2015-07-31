@@ -1,8 +1,8 @@
-# Links 
+## Links 
 * [100 years of Anchorage Muni Property by Decade](http://cdb.io/1HI29sH) A project done by Code for Anchorage.
 * A form-based code is a land development regulation that fosters predictable built results and a high-quality public realm by using physical form (rather than separation of uses) as the organizing principle for the code. A form-based code is a regulation, not a mere guideline, adopted into city, town, or county law. A form-based code offers a powerful alternative to conventional zoning regulation. http://formbasedcodes.org/definition
 
-# From Carlos Moreno tulsadesigner@gmail.com of Tulsa OK
+## From Carlos Moreno tulsadesigner@gmail.com of Tulsa OK
 
 we're working on a couple different fronts here in Tulsa, OK.
 
