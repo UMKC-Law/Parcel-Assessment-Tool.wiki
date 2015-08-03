@@ -1,6 +1,6 @@
 _**Please Note:** This Page will likely not remain up to date for long and maintenance may not be priority until a stable product is produced_
 
-From [@JRDeLisle](https://github.com/JRDeLisle)
+From [@JRDeLisle](https://github.com/JRDeLisle) :  
 "This is a sample of a tutorial I was putting together which will help on-board non-technical users. I started this as I wanted to send the link to others to see what we’re doing. We can discuss the acronym (PAT, PDAAT) or whatever but I’d like to move from the whimsical Pat to something more meaningful and/or professional. This will be helpful as we roll it out."  
 
 __The tutorial is modified from his original tutorial__
