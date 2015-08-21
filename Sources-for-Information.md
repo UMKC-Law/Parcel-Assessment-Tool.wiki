@@ -8,5 +8,5 @@
  - Market value
  - TIF information
  - Exemption & abatements status
-- [online.encodeplus.com/regs/kansascity/doc-viewer.aspx](online.encodeplus.com/regs/kansascity/doc-viewer.aspx)
+- [online.encodeplus.com/regs/kansascity/doc-viewer.aspx](http://online.encodeplus.com/regs/kansascity/doc-viewer.aspx)
  - Zoning Type Information and Regulations
